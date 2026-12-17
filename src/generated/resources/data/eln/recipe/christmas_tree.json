@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "eln:string_lights"
+    },
+    {
+      "item": "minecraft:spruce_sapling"
+    },
+    {
+      "item": "eln:string_lights"
+    }
+  ],
+  "result": {
+    "id": "eln:christmas_tree"
+  }
+}

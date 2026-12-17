@@ -11,6 +11,7 @@ batterychargera/batterychargera.obj
 batterychargerb/batterychargerb.obj
 boiler/boiler.obj
 capacitorbank/capacitorbank.obj
+christmastree/christmastree.obj
 classiclampsocket/classiclampsocket.obj
 columnbase/columnbase.obj
 columnsegment/columnsegment.obj
@@ -52,6 +53,7 @@ highcapacitybattery/highcapacitybattery.obj
 highcurrentbattery/highcurrentbattery.obj
 highvoltagebattery/highvoltagebattery.obj
 highvoltageswitch/highvoltageswitch.obj
+holidaycandle/holidaycandle.obj
 hub/hub.obj
 industrialpanel/industrialpanel.obj
 inlinepump200v/inlinepump200v.obj
@@ -122,6 +124,7 @@ steamturbine50v/steamturbine50v.obj
 stonecache/stonecache.obj
 stonefurnace/stonefurnace.obj
 streetlight/streetlight.obj
+stringlights/stringlights.obj
 submersiblepump200v/submersiblepump200v.obj
 submersiblepump50v/submersiblepump50v.obj
 tankalloy/tankalloy.obj

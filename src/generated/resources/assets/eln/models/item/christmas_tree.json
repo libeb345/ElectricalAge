@@ -1,0 +1,11 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "eln:item/christmas_tree_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "eln:item/christmas_tree_icon"
+    }
+  }
+}

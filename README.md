@@ -14,7 +14,7 @@
 >   Kotlin and the solver library are inside the jar.
 > - **Optional mods** (their 1.21.1 NeoForge builds): Jade (tooltips), JEI (recipes, cable kits), Curios (the battery
 >   belt's slot), GuideME (the Electrical Engineer's Ledger).
-> - **Tested:** the unit and property tests and all 466 GameTests pass; a client smoke test lays out and renders the device
+> - **Tested:** the unit and property tests and all 467 GameTests pass; a client smoke test lays out and renders the device
 >   gallery; the mod runs in a 1.21.1 pack with Create 6.0.10, Jade and JEI.
 > - **Multiplayer:** the server and every client need the same build (the build's commit is checked at login).
 > - **Building:** `./gradlew build` with a JDK 21 (Gradle downloads one if it finds none), or `./build121.sh build`

@@ -48,6 +48,17 @@ public class Wp10aContent implements ElnContent {
         registerColumn(83);
         registerAnvil(85);
         registerNixieTube();
+        registerFestive();
+    }
+
+    /** age-series (1.7.10 fork, Phase Q): the festive devices (group 69): Christmas Tree, Holiday Candle, String Lights. */
+    public static void registerFestive() {
+        transparentNodeItem.addDescriptor(0 + (69 << 6), new mods.eln.transparentnode.festive.ChristmasTreeDescriptor(
+            TR_NAME(Type.NONE, "Christmas Tree"), mods.eln.Eln.obj.getObj("christmastree")));
+        transparentNodeItem.addDescriptor(1 + (69 << 6), new mods.eln.transparentnode.festive.HolidayCandleDescriptor(
+            TR_NAME(Type.NONE, "Holiday Candle"), mods.eln.Eln.obj.getObj("holidaycandle")));
+        transparentNodeItem.addDescriptor(2 + (69 << 6), new mods.eln.transparentnode.festive.StringLightsDescriptor(
+            TR_NAME(Type.NONE, "String Lights"), mods.eln.Eln.obj.getObj("stringlights")));
     }
 
     /** age-series (1.7.10 fork, Phase Q): the Nixie Tube, one digit on three signal inputs (bottom pin). */

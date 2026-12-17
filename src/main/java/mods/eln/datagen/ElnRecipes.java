@@ -111,6 +111,18 @@ public final class ElnRecipes extends ElnRecipesBase {
             'g', stack(Blocks.GLASS_PANE),
             'r', stack(Items.REDSTONE),
             'i', findItemStack("Iron Cable"));
+        // festive devices: the age-series used a 120V LED bulb and materialString; 1.12 has 50V/200V LED bulbs and vanilla string
+        addShapelessRecipe(findItemStack("Christmas Tree", 1),
+            findItemStack("String Lights"), stack(Blocks.SPRUCE_SAPLING), findItemStack("String Lights"));
+        addRecipe(findItemStack("Holiday Candle", 1),
+            " g ",
+            "gbg",
+            " i ",
+            'g', stack(Blocks.GLASS_PANE),
+            'b', findItemStack("50V LED Bulb"),
+            'i', "ingotIron");
+        addShapelessRecipe(findItemStack("String Lights", 2),
+            findItemStack("50V LED Bulb"), stack(Items.STRING));
     }
 
     // ------------------------------------------------------------------ recipes (1.7.10)

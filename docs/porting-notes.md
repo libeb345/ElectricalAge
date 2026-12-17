@@ -385,7 +385,10 @@ The 1.12 tree is `upstream/ports/1.12` (local `port-1.12`); this port is pushed 
 parity and Baughn's sign-off): port the age-series fork's features (github.com/age-series/ElectricalAge, ~654 commits
 on 1.7.10) onto 26.x. Started with the Nixie Tube: age-series id group 117, sub-id 7 (`eln:transparent_node@7495`,
 `nixie_tube`), its model, digit atlas and icon (CC BY-NC-SA 3.0, Electrical Age team) and its recipe; front signal is
-dots, back digit, other sides blank (case `ageseries nixie tube`).
+dots, back digit, other sides blank (case `ageseries nixie tube`). Then the festive devices (age-series group 69:
+Christmas Tree, Holiday Candle, String Lights; ids 4416-4418): their shared element takes no cable, a lamp supply
+power channel named `xmas` at about 200 V lights them (`ageseries festive devices`); the recipes use the 50V LED bulb
+and vanilla string in place of the age-series 120V LED bulb and ore-dictionary materialString.
 
 - Power Capacitor (six-node) leaks with RC 30 min, not 1.12's 33 h (Baughn 2026-10-28; config
   `capacitorBank.powerCapacitorLeakTauSeconds`, `GoldenCase.CHANGED`). With the compressor's four Dielectrics a sand (was

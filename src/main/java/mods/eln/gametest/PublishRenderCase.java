@@ -113,6 +113,7 @@ final class PublishRenderCase implements TestCase {
             NodeBase node;
             try {
                 ctx.floor(p.below());
+                if (d.mustHaveWall()) ctx.floor(p.east());   // wall-only devices (the age-series String Lights)
                 if (d instanceof mods.eln.oil.SubmersiblePumpDescriptor)   // (it goes in water)
                     ctx.level().setBlock(p, net.minecraft.world.level.block.Blocks.WATER.defaultBlockState(), 2);
                 node = ctx.placeTransparent(e.getKey(), p).node;

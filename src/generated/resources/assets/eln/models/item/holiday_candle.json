@@ -1,0 +1,11 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "eln:item/holiday_candle_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "eln:item/holiday_candle_icon"
+    }
+  }
+}

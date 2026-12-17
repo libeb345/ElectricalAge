@@ -79,6 +79,9 @@ public final class ClientRenders {
         ElnRenders.transparent(mods.eln.oil.HeatExchangerDescriptor.class, mods.eln.oil.HeatExchangerRender::new);
         ElnRenders.transparent(mods.eln.transparentnode.smelter.SmelterDescriptor.class, mods.eln.transparentnode.smelter.SmelterRender::new);
         ElnRenders.transparent(mods.eln.transparentnode.nixietube.NixieTubeDescriptor.class, mods.eln.transparentnode.nixietube.NixieTubeRender::new);
+        ElnRenders.transparent(mods.eln.transparentnode.festive.ChristmasTreeDescriptor.class, mods.eln.transparentnode.festive.ChristmasTreeRender::new);
+        ElnRenders.transparent(mods.eln.transparentnode.festive.HolidayCandleDescriptor.class, mods.eln.transparentnode.festive.HolidayCandleRender::new);
+        ElnRenders.transparent(mods.eln.transparentnode.festive.StringLightsDescriptor.class, mods.eln.transparentnode.festive.StringLightsRender::new);
         ElnRenders.transparent(mods.eln.oil.SteamOvenDescriptor.class, mods.eln.oil.SteamOvenRender::new);
         ElnRenders.transparent(mods.eln.anvil.ElectricalAnvilDescriptor.class, mods.eln.anvil.ElectricalAnvilRender::new);
         ElnRenders.transparent(mods.eln.transparentnode.capacitorbank.CapacitorBankDescriptor.class, mods.eln.transparentnode.capacitorbank.CapacitorBankRender::new);

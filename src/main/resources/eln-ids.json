@@ -2116,5 +2116,23 @@
   "display": "Nixie Tube",
   "kind": "transparent_node",
   "name": "nixie_tube"
+ },
+ "eln:transparent_node@4416": {
+  "descriptor": "ChristmasTreeDescriptor",
+  "display": "Christmas Tree",
+  "kind": "transparent_node",
+  "name": "christmas_tree"
+ },
+ "eln:transparent_node@4417": {
+  "descriptor": "HolidayCandleDescriptor",
+  "display": "Holiday Candle",
+  "kind": "transparent_node",
+  "name": "holiday_candle"
+ },
+ "eln:transparent_node@4418": {
+  "descriptor": "StringLightsDescriptor",
+  "display": "String Lights",
+  "kind": "transparent_node",
+  "name": "string_lights"
  }
 }
