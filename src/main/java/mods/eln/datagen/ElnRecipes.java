@@ -99,6 +99,18 @@ public final class ElnRecipes extends ElnRecipesBase {
         run("recipeFuelBurnerItem", ElnRecipes::recipeFuelBurnerItem);
         run("recipeECoal", ElnRecipes::recipeECoal);
         run("recipeGridDevices", ElnRecipes::recipeGridDevices);
+        run("recipeAgeSeries", ElnRecipes::recipeAgeSeries);
+    }
+
+    /** age-series (1.7.10 fork, Phase Q): the Nixie Tube, glass and redstone around an iron cable. */
+    public static void recipeAgeSeries() {
+        addRecipe(findItemStack("Nixie Tube", 1),
+            " g ",
+            "grg",
+            "iii",
+            'g', stack(Blocks.GLASS_PANE),
+            'r', stack(Items.REDSTONE),
+            'i', findItemStack("Iron Cable"));
     }
 
     // ------------------------------------------------------------------ recipes (1.7.10)

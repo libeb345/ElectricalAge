@@ -1,0 +1,11 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "eln:item/nixie_tube_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "eln:item/nixie_tube_icon"
+    }
+  }
+}

@@ -47,6 +47,13 @@ public class Wp10aContent implements ElnContent {
         registerSmelter(82);
         registerColumn(83);
         registerAnvil(85);
+        registerNixieTube();
+    }
+
+    /** age-series (1.7.10 fork, Phase Q): the Nixie Tube, one digit on three signal inputs (bottom pin). */
+    public static void registerNixieTube() {
+        transparentNodeItem.addDescriptor(7 + (117 << 6), new mods.eln.transparentnode.nixietube.NixieTubeDescriptor(
+            TR_NAME(Type.NONE, "Nixie Tube"), mods.eln.Eln.obj.getObj("nixietube")));
     }
 
     /** The electrical anvil (Baughn 2026-10-28): a workshop desk on 800 V; model mods.eln.cad.models.ElectricalAnvil. */

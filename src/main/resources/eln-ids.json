@@ -2110,5 +2110,11 @@
   "display": "Capacitor Bank",
   "kind": "transparent_node",
   "name": "capacitor_bank"
+ },
+ "eln:transparent_node@7495": {
+  "descriptor": "NixieTubeDescriptor",
+  "display": "Nixie Tube",
+  "kind": "transparent_node",
+  "name": "nixie_tube"
  }
 }
